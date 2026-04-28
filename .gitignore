@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+.out/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+tsconfig.tsbuildinfo
+
+# OS & IDE
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/

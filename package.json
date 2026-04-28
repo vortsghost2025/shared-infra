@@ -1,0 +1,25 @@
+{
+  "name": "@freeagent/shared-infra",
+  "version": "1.0.0",
+  "description": "Shared infrastructure tools, scripts, CI/CD configs, and utilities for FreeAgent",
+  "private": true,
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"No tests defined\" && exit 0",
+    "lint": "echo \"No linter configured\" && exit 0"
+  },
+  "keywords": [
+    "freeagent",
+    "infrastructure",
+    "ci-cd",
+    "scripts",
+    "utilities",
+    "devops"
+  ],
+  "author": "FreeAgent Engineering",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
